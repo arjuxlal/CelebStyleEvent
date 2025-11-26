@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CELEB STYLE EVENTS | Luxury Planning</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <h1>CELEB<span> STYLE </span>EVENTS</h1>
+            <p>Monochrome Elegance. Timeless Memories.</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        
+        <ul class="nav-links">
+            <li><a href="#home" class="active"><i class="fas fa-home"></i> <span>Home</span></a></li>
+            <li><a href="#services"><i class="fas fa-wine-glass-alt"></i> <span>Services</span></a></li>
+            <li><a href="#gallery"><i class="fas fa-camera-retro"></i> <span>Gallery</span></a></li>
+            <li><a href="#contact"><i class="fas fa-envelope-open-text"></i> <span>Contact</span></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-in-up">
+                <h2>The Art of Celebration</h2>
+                <p>Curating exclusive weddings & events in black and white perfection.</p>
+                <a href="#contact" class="cta-btn">Design Your Event</a>
+            </div>
+        </section>
+
+        <section id="services" class="info-grid">
+            <div class="card scroll-animate">
+                <i class="fas fa-fingerprint icon-lg"></i>
+                <h3>Our Passion</h3>
+                <p>We believe in the power of contrast. Every detail is meticulously crafted to stand out.</p>
+            </div>
+            <div class="card scroll-animate">
+                <i class="fas fa-hourglass-half icon-lg"></i>
+                <h3>The Experience</h3>
+                <p>15 Years of seamless execution. We work in the shadows so you can shine in the light.</p>
+            </div>
+            <div class="card scroll-animate">
+                <i class="fas fa-concierge-bell icon-lg"></i>
+                <h3>Full Service</h3>
+                <p>From architectural stage design to cinematic videography, we handle the spectrum.</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <h2 class="section-title">Visual Anthology</h2>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="catering">Catering</button>
+                <button class="filter-btn" data-filter="stage">Stage Decor</button>
+                <button class="filter-btn" data-filter="photo">Photo & Video</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="catering">
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Catering">
+                    <div class="overlay"><i class="fas fa-utensils"></i></div>
+                </div>
+                
+                <div class="gallery-item" data-category="stage">
+                    <img src="https://i.pinimg.com/736x/39/1f/a5/391fa59ef8e552a4751d6f9ed153091d.jpg" alt="Stage Decor">
+                    <div class="overlay"><i class="fas fa-couch"></i></div>
+                </div>
+
+                <div class="gallery-item" data-category="photo">
+                    <img src="https://i.pinimg.com/736x/59/bf/44/59bf4402baeed5b2a9c60f0aa28c26f7.jpg" alt="Photography">
+                    <div class="overlay"><i class="fas fa-video"></i></div>
+                </div>
+                
+                <div class="gallery-item" data-category="stage">
+                    <img src="https://i.pinimg.com/1200x/38/f1/bd/38f1bdca4c31b2f385a6210ec0b85147.jpg" alt="Stage">
+                    <div class="overlay"><i class="fas fa-chair"></i></div>
+                </div>
+                 <div class="gallery-item" data-category="catering">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Catering">
+                    <div class="overlay"><i class="fas fa-glass-cheers"></i></div>
+                </div>
+                <div class="gallery-item" data-category="photo">
+                    <img src="https://i.pinimg.com/736x/45/0a/b2/450ab2b502389712504a520ab2e69171.jpg" alt="Photo">
+                    <div class="overlay"><i class="fas fa-camera"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Initiate Contact</h2>
+            <div class="contact-container">
+                <div class="contact-info scroll-animate">
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Studio</h4>
+                        <p>101 Onyx Tower, Metro City</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p>hello@noirevents.com</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-share-alt"></i>
+                        <h4>Socials</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form scroll-animate">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected>Select Event Type</option>
+                            <option>Wedding Ceremony</option>
+                            <option>Corporate Gala</option>
+                            <option>Private Party</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us your vision..." rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="cta-btn">Send Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 NOIR EVENTS. Minimalist Perfection.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
